@@ -1,7 +1,7 @@
 class Procwarden < Formula
   desc "A memory warden for AI coding sessions on macOS"
   homepage "https://github.com/Aliixxx0/ProcWarden"
-  # license "..." # add a LICENSE file to the ProcWarden repo and set it here
+  license "MIT"
   url "https://github.com/Aliixxx0/ProcWarden.git",
       tag:      "v0.2.0",
       revision: "a46b982b02f5d33eb32d0802bd4068166ed74ab3"
