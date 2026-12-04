@@ -11,6 +11,13 @@ brew tap Aliixxx0/procwarden
 brew install procwarden
 ```
 
+On recent Homebrew, third-party taps are "untrusted" by default; if `brew install`
+refuses, trust the tap first (it is a one-time, local opt-in):
+
+```sh
+brew trust Aliixxx0/procwarden
+```
+
 Then, per project:
 
 ```sh
